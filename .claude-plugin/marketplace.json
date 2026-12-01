@@ -1,0 +1,8 @@
+{
+  "name": "ambition-skill",
+  "description": "The ambition skill for Claude Code.",
+  "owner": { "name": "Sathish Sugavanam" },
+  "plugins": [
+    { "name": "ambition", "source": "./", "description": "Raises the ambition of a task through height, range and depth." }
+  ]
+}

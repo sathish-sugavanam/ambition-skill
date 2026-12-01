@@ -1,0 +1,8 @@
+{
+  "name": "ambition",
+  "version": "1.0.0",
+  "description": "Raises the ambition of a task through height, range and depth.",
+  "author": { "name": "Sathish Sugavanam", "url": "https://github.com/sathish-sugavanam" },
+  "license": "MIT",
+  "keywords": ["ambition", "planning", "prompting", "quality"]
+}
